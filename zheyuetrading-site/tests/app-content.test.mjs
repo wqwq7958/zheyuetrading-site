@@ -7,12 +7,21 @@ const sections = fs.readFileSync(new URL("../src/components/SiteSections.jsx", i
 
 test("uses the approved global trading positioning", () => {
   assert.match(sections, /GLOBAL TRADING & SOURCING COMPANY/);
-  assert.match(sections, /Sourcing Made Clear/);
+  assert.match(sections, /Outdoor living, sourced with purpose/);
   assert.match(sections, /Established in 2015/);
+});
+
+test("promotes outdoor furniture and the design team", () => {
+  assert.match(sections, /outdoor-hero\.webp/);
+  assert.match(sections, /DESIGN & DEVELOPMENT/);
+  assert.match(sections, /From idea to/);
+  assert.match(sections, /production-ready brief/);
+  assert.doesNotMatch(sections, /pipe production/i);
 });
 
 test("keeps page state in App and composes focused sections", () => {
   assert.match(app, /selectedProduct/);
   assert.match(app, /<ProductGrid/);
+  assert.match(app, /<DesignSupport/);
   assert.match(app, /<InquiryForm/);
 });
