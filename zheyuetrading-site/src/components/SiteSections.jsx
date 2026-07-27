@@ -1,5 +1,6 @@
 import {
   advantages,
+  designSteps,
   productCategories,
   projectEvidence,
   serviceSteps,
@@ -23,16 +24,16 @@ export function Hero() {
     <section className="hero" id="home" aria-labelledby="hero-title">
       <img
         className="hero-image"
-        src="/assets/trading/furniture.webp"
-        alt="Contemporary furniture collection in a refined interior"
+        src="/assets/trading/outdoor-hero.webp"
+        alt="Contemporary outdoor dining and lounge furniture on a landscaped terrace"
       />
       <div className="hero-shade" />
       <div className="hero-content page-shell">
         <p className="hero-kicker">GLOBAL TRADING & SOURCING COMPANY</p>
-        <h1 id="hero-title">Sourcing Made Clear.<br />Business Made Possible.</h1>
+        <h1 id="hero-title">Outdoor living,<br />sourced with purpose.</h1>
         <p className="hero-lead">
-          We connect global buyers with suitable suppliers in China and coordinate
-          every step—from the first brief to export.
+          From outdoor collections to everyday products, we connect global buyers with
+          suitable suppliers and support custom development from brief to export.
         </p>
         <div className="hero-actions">
           <a className="button button-accent" href="#contact">Start a Sourcing Request</a>
@@ -74,8 +75,8 @@ export function ProductGrid({ onSelectProduct }) {
         <div className="section-heading-row">
           <SectionHeading
             eyebrow="WHAT WE SOURCE"
-            title="One partner. A wider world of products."
-            intro="Furniture is a core category, but our role is broader: understand the brief, find suitable suppliers and keep the project moving."
+            title="Outdoor furniture first. Sourcing without limits."
+            intro="Outdoor furniture is a key strength, supported by broad sourcing for furniture, daily essentials, project products and custom OEM requirements."
           />
           <p className="section-index">01</p>
         </div>
@@ -105,6 +106,41 @@ export function ProductGrid({ onSelectProduct }) {
           ))}
         </div>
       </div>
+    </section>
+  );
+}
+
+export function DesignSupport() {
+  return (
+    <section className="design-section" aria-labelledby="design-title">
+      <div className="page-shell design-intro">
+        <div>
+          <p className="eyebrow">DESIGN & DEVELOPMENT</p>
+          <h2 id="design-title">From idea to<br />production-ready brief.</h2>
+        </div>
+        <div className="design-copy">
+          <p className="design-lead">
+            Our design team helps translate reference images, market needs and product
+            ideas into clearer specifications for suitable supplier partners.
+          </p>
+          <p>
+            We can support materials, finishes, dimensions, samples and packaging while
+            keeping one communication flow from concept review to export coordination.
+          </p>
+          <a className="text-link text-link-light" href="#contact">
+            Start a custom project <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+      <ol className="page-shell design-steps">
+        {designSteps.map((step) => (
+          <li key={step.number}>
+            <span>{step.number}</span>
+            <h3>{step.title}</h3>
+            <p>{step.text}</p>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }
@@ -146,7 +182,7 @@ export function WhyChooseUs() {
           <SectionHeading
             eyebrow="WHY ZHEYUE"
             title="Built for buyers who need clarity, not complexity."
-            intro="A practical sourcing partner for multi-category orders, custom requirements and export coordination."
+            intro="A practical sourcing partner for outdoor furniture, multi-category orders, design development and export coordination."
           />
           <p className="section-index">03</p>
         </div>

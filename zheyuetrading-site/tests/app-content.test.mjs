@@ -7,7 +7,8 @@ const sections = fs.readFileSync(new URL("../src/components/SiteSections.jsx", i
 
 test("uses the approved global trading positioning", () => {
   assert.match(sections, /GLOBAL TRADING & SOURCING COMPANY/);
-  assert.match(sections, /Outdoor living, sourced with purpose/);
+  assert.match(sections, /Outdoor living/);
+  assert.match(sections, /sourced with purpose/);
   assert.match(sections, /Established in 2015/);
 });
 

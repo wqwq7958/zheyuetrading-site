@@ -4,6 +4,7 @@ import { InquiryForm } from "./components/InquiryForm.jsx";
 import {
   About,
   Contact,
+  DesignSupport,
   Hero,
   ProductGrid,
   Projects,
@@ -62,6 +63,7 @@ export function App() {
         <TrustStrip />
         <About />
         <ProductGrid onSelectProduct={selectProduct} />
+        <DesignSupport />
         <Services />
         <WhyChooseUs />
         <Projects />
