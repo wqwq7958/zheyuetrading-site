@@ -156,7 +156,7 @@ export const projectEvidence = [
   { image: "/assets/partners/metalwork-factory-visit.webp", label: "Buyer and supplier visit" },
   { image: "/assets/partners/printing-supplier-visit.webp", label: "Supplier discussion" },
   { image: "/assets/partners/international-team-visit.webp", label: "International project coordination" },
-  { image: "/assets/partners/ceramics-partner-visit.webp", label: "Partner visit in China" },
+  { image: "/assets/partners/ceramics-visit.webp", label: "Partner visit in China" },
 ];
 ```
 
