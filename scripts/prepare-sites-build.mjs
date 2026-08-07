@@ -8,6 +8,13 @@ const dist = path.join(root, "dist");
 const index = path.join(dist, "client", "index.html");
 const worker = path.join(root, "worker", "index.js");
 const hosting = path.join(root, ".openai", "hosting.json");
+const productRoutes = [
+  "garden-outdoor",
+  "furniture",
+  "sanitary",
+  "consumer-products",
+  "oem-solutions",
+];
 
 for (const file of [index, worker, hosting]) {
   if (!existsSync(file)) throw new Error("Missing Sites build input: " + file);
@@ -18,4 +25,10 @@ mkdirSync(path.join(dist, ".openai"), { recursive: true });
 copyFileSync(worker, path.join(dist, "server", "index.js"));
 copyFileSync(hosting, path.join(dist, ".openai", "hosting.json"));
 
-console.log("Prepared Sites build: dist/server/index.js and dist/.openai/hosting.json");
+for (const route of productRoutes) {
+  const routeIndex = path.join(dist, "client", "products", route, "index.html");
+  mkdirSync(path.dirname(routeIndex), { recursive: true });
+  copyFileSync(index, routeIndex);
+}
+
+console.log("Prepared Sites build: worker, hosting metadata, and product route entry points");
