@@ -44,6 +44,10 @@ test("resolves product detail page data from URL path", () => {
     getProductCategoryByPath("/products/furniture")?.title,
     "Furniture & Home Products",
   );
+  assert.equal(
+    getProductCategoryByPath("/products/furniture/")?.title,
+    "Furniture & Home Products",
+  );
 
   assert.equal(getProductCategoryByPath("/products/not-real"), null);
 });

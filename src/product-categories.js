@@ -242,5 +242,6 @@ export const productCategories = [
 ];
 
 export function getProductCategoryByPath(pathname) {
-  return productCategories.find((category) => category.path === pathname) ?? null;
+  const normalizedPath = pathname.replace(/\/+$/, "") || "/";
+  return productCategories.find((category) => category.path === normalizedPath) ?? null;
 }
