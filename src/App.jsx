@@ -54,32 +54,32 @@ const manufacturingNetwork = [
 
 const customerStories = [
   {
-    market: "Israel Distributor",
-    products: "Furniture, garden tools and hardware products",
-    story: "Started from a small trial order and developed into a long-term partnership through trust and continuous cooperation.",
-    image: "customer-success-israel-distributor.webp",
-    alt: "Zheyue Trading meeting with international business partners from Israel",
+      market: "Israel Distributor",
+      products: "Furniture, garden tools and hardware products",
+      story: "Started from a small trial order and developed into a long-term partnership through trust and continuous cooperation.",
+      image: "customer-success-israel-distributor.jpg",
+      alt: "Zheyue Trading founder meeting an international customer",
   },
   {
-    market: "New Zealand Brand",
-    products: "Baby diapers and pull-up pants",
-    story: "Supported product development, testing and communication, leading to a five-year cooperation agreement.",
-    image: "customer-success-new-zealand-brand.webp",
-    alt: "Zheyue Trading customer visit for product sourcing and brand cooperation",
+      market: "New Zealand Brand",
+      products: "Baby diapers and pull-up pants",
+      story: "Supported product development, testing and communication, leading to a five-year cooperation agreement.",
+      image: "customer-success-australia-brand.webp",
+      alt: "Zheyue Trading customer visit for product sourcing and brand cooperation",
   },
   {
-    market: "Saudi Startup",
-    products: "Photo albums, frames and packaging products",
-    story: "Helped a startup build a supply chain from the beginning with flexible sourcing and communication support.",
-    image: "customer-success-saudi-startup.webp",
-    alt: "Zheyue Trading business meeting with international startup partners",
+      market: "Saudi Startup",
+      products: "Photo albums, frames and packaging products",
+      story: "Helped a startup build a supply chain from the beginning with flexible sourcing and communication support.",
+      image: "customer-success-new-zealand-brand.webp",
+      alt: "Zheyue Trading business meeting with international startup partners",
   },
   {
-    market: "Australia Brand",
-    products: "OEM pet products",
-    story: "Supported design development, 3D prototype confirmation and mold production communication.",
-    image: "customer-success-australia-brand.webp",
-    alt: "Zheyue Trading customer visit for OEM product development",
+      market: "Australia Brand",
+      products: "OEM pet products",
+      story: "Supported design development, 3D prototype confirmation and mold production communication.",
+      image: "customer-success-saudi-startup.webp",
+      alt: "Zheyue Trading customer visit for OEM product development",
   },
 ];
 
@@ -328,7 +328,10 @@ export function App() {
           <>
         <section className="hero">
           <div className="hero-bg" aria-hidden="true">
-            <img src={realAsset("zheyue-hero-customer-quality-visit.webp")} alt="" />
+             <img
+               src={realAsset("zheyu-hero-sourcing-review-2026.jpg")}
+               alt="Zheyue Trading team reviewing artificial grass samples with an international customer"
+             />
           </div>
           <div className="hero-copy">
             <span className="eyebrow hero-eyebrow">China Made Simple. Business Made Personal.</span>
